@@ -10,3 +10,6 @@ def rectangle(matrix, row_start, row_stop, column_start, column_stop):
 def replace_rectangle(matrix, row_start, row_stop, column_start, column_stop, value):
     matrix[row_start:row_stop, column_start:column_stop] = value
     return matrix
+
+def matrix_vector_product(matrix, vector):
+    return matrix @ vector
