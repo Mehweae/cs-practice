@@ -27,4 +27,4 @@ def tensor_channel_mean(tensor):
     return np.mean(tensor, axis=-1)
 
 def point_distance(first, second):
-    return np.linalg.norm(first - second)
+    return np.linalg.norm(np.array(first) - np.array(second))
