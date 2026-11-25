@@ -6,3 +6,7 @@ print(make_table(3,4))
 
 def rectangle(matrix, row_start, row_stop, column_start, column_stop):
     return matrix[row_start:row_stop, column_start:column_stop]
+
+def replace_rectangle(matrix, row_start, row_stop, column_start, column_stop, value):
+    matrix[row_start:row_stop, column_start:column_stop] = value
+    return matrix
