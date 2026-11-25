@@ -13,3 +13,6 @@ def replace_rectangle(matrix, row_start, row_stop, column_start, column_stop, va
 
 def matrix_vector_product(matrix, vector):
     return matrix @ vector
+
+def matrix_multiply(left, right):
+    return left @ right
