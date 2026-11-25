@@ -16,3 +16,7 @@ def matrix_vector_product(matrix, vector):
 
 def matrix_multiply(left, right):
     return left @ right
+
+def transpose_matrix(matrix):
+    return matrix.T
+
