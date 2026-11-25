@@ -20,3 +20,5 @@ def matrix_multiply(left, right):
 def transpose_matrix(matrix):
     return matrix.T
 
+def solve_system(matrix, vector):
+    return np.linalg.solve(matrix, vector)
