@@ -22,3 +22,6 @@ def transpose_matrix(matrix):
 
 def solve_system(matrix, vector):
     return np.linalg.solve(matrix, vector)
+
+def tensor_channel_mean(tensor):
+    return np.mean(tensor, axis=-1)
