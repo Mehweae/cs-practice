@@ -9,7 +9,7 @@ def rectangle(matrix, row_start, row_stop, column_start, column_stop):
 def replace_rectangle(matrix, row_start, row_stop, column_start, column_stop, value):
     m = np.array(matrix)
     m[row_start:row_stop, column_start:column_stop] = value
-    return m
+    return m.tolist()
 
 def matrix_vector_product(matrix, vector):
     return (np.array(matrix) @ np.array(vector)).tolist()
