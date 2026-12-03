@@ -48,3 +48,14 @@ ax.grid(axis="y")
 fig.savefig(charts / "03_travel_time.png", dpi=150)
 plt.close(fig)
 
+#task 4
+study_hours = [1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 6]
+test_score = [42, 47, 51, 56, 58, 64, 67, 71, 74, 81]
+
+fig, ax = plt.subplots()
+ax.scatter(study_hours, test_score, s=70, alpha=0.7)
+ax.set_title("Подготовка и результат теста")
+ax.set_xlabel("Подготовка, часы")
+ax.set_ylabel("Баллы")
+fig.savefig(charts / "04_study_score.png", dpi=150)
+plt.close(fig)
