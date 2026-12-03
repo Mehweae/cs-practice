@@ -17,3 +17,17 @@ ax.set_ylabel("Посетители, чел.")
 ax.grid(True)
 fig.savefig(charts / "01_library.png", dpi=150)
 plt.close(fig)
+
+#task 2
+courses = ["Python", "Английский", "Дизайн", "Робототехника"]
+students = [34, 21, 17, 28]
+
+fig, ax = plt.subplots()
+bars = ax.bar(courses, students)
+ax.bar_label(bars, padding=2)
+ax.set_title("Запись на факультативы")
+ax.set_xlabel("Факультатив")
+ax.set_ylabel("Студенты, чел.")
+ax.set_ylim(0, 40)
+fig.savefig(charts / "02_courses.png", dpi=150)
+plt.close(fig)
